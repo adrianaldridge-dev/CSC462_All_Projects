@@ -1,0 +1,6 @@
+POLICY: FCFS
+PROCESSES: 4
+1, 0, 6
+2, 1, 4
+3, 2, 8
+4, 3, 3

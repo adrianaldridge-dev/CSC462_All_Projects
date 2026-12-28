@@ -1,0 +1,45 @@
+POLICY: 'FCFS'
+
+========================================
+Running Policy: FCFS
+========================================
+[Time 000] Process 1 arrived
+[Time 000] Process 1 executing (Remaining: 5)
+[Time 001] Process 2 arrived
+[Time 001] Process 1 executing (Remaining: 4)
+[Time 002] Process 3 arrived
+[Time 002] Process 1 executing (Remaining: 3)
+[Time 003] Process 4 arrived
+[Time 003] Process 1 executing (Remaining: 2)
+[Time 004] Process 1 executing (Remaining: 1)
+[Time 005] Process 1 executing (Remaining: 0)
+[Time 006] Process 1 finished
+[Time 006] Process 2 executing (Remaining: 3)
+[Time 007] Process 2 executing (Remaining: 2)
+[Time 008] Process 2 executing (Remaining: 1)
+[Time 009] Process 2 executing (Remaining: 0)
+[Time 010] Process 2 finished
+[Time 010] Process 3 executing (Remaining: 7)
+[Time 011] Process 3 executing (Remaining: 6)
+[Time 012] Process 3 executing (Remaining: 5)
+[Time 013] Process 3 executing (Remaining: 4)
+[Time 014] Process 3 executing (Remaining: 3)
+[Time 015] Process 3 executing (Remaining: 2)
+[Time 016] Process 3 executing (Remaining: 1)
+[Time 017] Process 3 executing (Remaining: 0)
+[Time 018] Process 3 finished
+[Time 018] Process 4 executing (Remaining: 2)
+[Time 019] Process 4 executing (Remaining: 1)
+[Time 020] Process 4 executing (Remaining: 0)
+[Time 021] Process 4 finished
+[Time 021] CPU Idle
+
+--- Performance Metrics ---
+PID	Arrival	Burst	Waiting	Turnaround	Response
+1	0	6	0	6		0
+2	1	4	5	9		5
+3	2	8	8	16		8
+4	3	3	15	18		15
+
+Average Waiting Time: 7.00
+Average Turnaround Time: 12.25

@@ -1,0 +1,45 @@
+POLICY: 'ROUND_ROBIN'
+
+========================================
+Running Policy: Round Robin
+========================================
+[Time 000] Process 1 arrived
+[Time 000] Process 1 executing (Remaining: 5)
+[Time 001] Process 2 arrived
+[Time 001] Process 1 executing (Remaining: 4)
+[Time 002] Process 3 arrived
+[Time 002] Process 2 executing (Remaining: 3)
+[Time 003] Process 4 arrived
+[Time 003] Process 2 executing (Remaining: 2)
+[Time 004] Process 3 executing (Remaining: 7)
+[Time 005] Process 3 executing (Remaining: 6)
+[Time 006] Process 1 executing (Remaining: 3)
+[Time 007] Process 1 executing (Remaining: 2)
+[Time 008] Process 4 executing (Remaining: 2)
+[Time 009] Process 4 executing (Remaining: 1)
+[Time 010] Process 2 executing (Remaining: 1)
+[Time 011] Process 2 executing (Remaining: 0)
+[Time 012] Process 2 finished
+[Time 012] Process 3 executing (Remaining: 5)
+[Time 013] Process 3 executing (Remaining: 4)
+[Time 014] Process 1 executing (Remaining: 1)
+[Time 015] Process 1 executing (Remaining: 0)
+[Time 016] Process 1 finished
+[Time 016] Process 4 executing (Remaining: 0)
+[Time 017] Process 4 finished
+[Time 017] Process 3 executing (Remaining: 3)
+[Time 018] Process 3 executing (Remaining: 2)
+[Time 019] Process 3 executing (Remaining: 1)
+[Time 020] Process 3 executing (Remaining: 0)
+[Time 021] Process 3 finished
+[Time 021] CPU Idle
+
+--- Performance Metrics ---
+PID	Arrival	Burst	Waiting	Turnaround	Response
+1	0	6	10	16		0
+2	1	4	7	11		1
+3	2	8	11	19		2
+4	3	3	11	14		5
+
+Average Waiting Time: 9.75
+Average Turnaround Time: 15.00
